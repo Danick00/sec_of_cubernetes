@@ -1,0 +1,45 @@
+# 1. Блокируем весь входящий трафик во frontend по умолчанию
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: frontend-default-deny
+  namespace: frontend
+spec:
+  podSelector: {}
+  policyTypes:
+  - Ingress
+
+# 2. Блокируем весь входящий трафик в backend по умолчанию
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: backend-default-deny
+  namespace: backend
+spec:
+  podSelector: {}
+  policyTypes:
+  - Ingress
+---
+# 3. Разрешаем трафик из frontend в backend только на порт 5432
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: allow-frontend-to-backend
+  namespace: backend
+spec:
+  podSelector:
+    matchLabels:
+      app: backend
+  policyTypes:
+  - Ingress
+  ingress:
+  - from:
+    - namespaceSelector:
+        matchLabels:
+          kubernetes.io/metadata.name: frontend
+      podSelector:
+        matchLabels:
+          app: frontend
+    ports:
+    - protocol: TCP
+      port: 5432

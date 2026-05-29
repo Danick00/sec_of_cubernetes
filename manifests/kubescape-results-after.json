@@ -1,0 +1,278 @@
+
+[
+    38;5;238m[
+        1m──────────────────────────────────────────────────[
+            22m[
+                39m
+
+[
+                    37mFramework scanned: NSA[
+                        39m
+[
+                            37m[
+                                39m
+[
+                                    37m[
+                                        39m╭─────────────────┬────╮
+│        Controls │ 26 │
+│          Passed │ 7  │
+│          Failed │ 17 │
+│ Action Required │ 2  │
+╰─────────────────┴────╯
+[
+                                            37m[
+                                                39m
+[
+                                                    37mFailed resources by severity:[
+                                                        39m
+[
+                                                            37m[
+                                                                39m
+[
+                                                                    37m[
+                                                                        39m╭──────────┬────╮
+│ Critical │ [
+                                                                            38;5;1m[
+                                                                                1m0[
+                                                                                    22m[
+                                                                                        39m  │
+│     High │ [
+                                                                                            38;5;196m[
+                                                                                                1m49[
+                                                                                                    22m[
+                                                                                                        39m │
+│   Medium │ [
+                                                                                                            38;5;166m[
+                                                                                                                1m97[
+                                                                                                                    22m[
+                                                                                                                        39m │
+│      Low │ [
+                                                                                                                            38;5;220m[
+                                                                                                                                1m14[
+                                                                                                                                    22m[
+                                                                                                                                        39m │
+╰──────────┴────╯
+[
+                                                                                                                                            37m[
+                                                                                                                                                39m
+[
+                                                                                                                                                    37m[
+                                                                                                                                                        39m[
+                                                                                                                                                            37mRun with '--verbose'/'-v' to see control failures for each resource.[
+                                                                                                                                                                39m
+[
+                                                                                                                                                                    37m[
+                                                                                                                                                                        39m
+[
+                                                                                                                                                                            37m[
+                                                                                                                                                                                39m╭─────────────────────────────────────────────────────────────────────────╮
+│ Controls                                                                │
+├─────────────────────────────────────────────────────────────────────────┤
+│                      Severity           : [
+                                                                                                                                                                                    38;5;1m[
+                                                                                                                                                                                        1mCritical[
+                                                                                                                                                                                            22m[
+                                                                                                                                                                                                39m                      │
+│     Control Name       : Disable anonymous access to Kubelet service    │
+│                          Failed Resources   : 0                         │
+│                          All Resources      : 0                         │
+│                  % Compliance-Score : Action Required *                 │
+├─────────────────────────────────────────────────────────────────────────┤
+│                      Severity           : [
+                                                                                                                                                                                                    38;5;1m[1mCritical[
+                                                                                                                                                                                                            22m[
+                                                                                                                                                                                                                39m                      │
+│      Control Name       : Enforce Kubelet client TLS authentication     │
+│                          Failed Resources   : 0                         │
+│                          All Resources      : 0                         │
+│                  % Compliance-Score : Action Required *                 │
+├─────────────────────────────────────────────────────────────────────────┤
+│                        Severity           : [
+                                                                                                                                                                                                                    38;5;196m[
+                                                                                                                                                                                                                        1mHigh[
+                                                                                                                                                                                                                            22m[
+                                                                                                                                                                                                                                39m                        │
+│   Control Name       : Applications credentials in configuration files  │
+│                          Failed Resources   : 5                         │
+│                         All Resources      : 62                         │
+│                         % Compliance-Score : 92%                        │
+├─────────────────────────────────────────────────────────────────────────┤
+│                        Severity           : [
+                                                                                                                                                                                                                                    38;5;196m[
+                                                                                                                                                                                                                                        1mHigh[
+                                                                                                                                                                                                                                            22m[
+                                                                                                                                                                                                                                                39m                        │
+│                 Control Name       : HostNetwork access                 │
+│                          Failed Resources   : 3                         │
+│                         All Resources      : 28                         │
+│                         % Compliance-Score : 89%                        │
+├─────────────────────────────────────────────────────────────────────────┤
+│                        Severity           : [
+                                                                                                                                                                                                                                                    38;5;196m[
+                                                                                                                                                                                                                                                        1mHigh[
+                                                                                                                                                                                                                                                            22m[
+                                                                                                                                                                                                                                                                39m                        │
+│                Control Name       : Privileged container                │
+│                          Failed Resources   : 3                         │
+│                         All Resources      : 28                         │
+│                         % Compliance-Score : 89%                        │
+├─────────────────────────────────────────────────────────────────────────┤
+│                        Severity           : [
+                                                                                                                                                                                                                                                                    38;5;196m[
+                                                                                                                                                                                                                                                                        1mHigh[
+                                                                                                                                                                                                                                                                            22m[
+                                                                                                                                                                                                                                                                                39m                        │
+│              Control Name       : Ensure CPU limits are set             │
+│                         Failed Resources   : 21                         │
+│                         All Resources      : 28                         │
+│                         % Compliance-Score : 25%                        │
+├─────────────────────────────────────────────────────────────────────────┤
+│                        Severity           : [
+                                                                                                                                                                                                                                                                                    38;5;196m[
+                                                                                                                                                                                                                                                                                        1mHigh[
+                                                                                                                                                                                                                                                                                            22m[
+                                                                                                                                                                                                                                                                                                39m                        │
+│            Control Name       : Ensure memory limits are set            │
+│                         Failed Resources   : 17                         │
+│                         All Resources      : 28                         │
+│                         % Compliance-Score : 39%                        │
+├─────────────────────────────────────────────────────────────────────────┤
+│                       Severity           : [
+                                                                                                                                                                                                                                                                                                    38;5;166m[
+                                                                                                                                                                                                                                                                                                        1mMedium[
+                                                                                                                                                                                                                                                                                                            22m[
+                                                                                                                                                                                                                                                                                                                39m                       │
+│ Control Name       : Prevent containers from allowing command execution │
+│                          Failed Resources   : 3                         │
+│                         All Resources      : 120                        │
+│                         % Compliance-Score : 98%                        │
+├─────────────────────────────────────────────────────────────────────────┤
+│                       Severity           : [
+                                                                                                                                                                                                                                                                                                                    38;5;166m[
+                                                                                                                                                                                                                                                                                                                        1mMedium[
+                                                                                                                                                                                                                                                                                                                            22m[
+                                                                                                                                                                                                                                                                                                                                39m                       │
+│                 Control Name       : Non-root containers                │
+│                         Failed Resources   : 16                         │
+│                         All Resources      : 28                         │
+│                         % Compliance-Score : 43%                        │
+├─────────────────────────────────────────────────────────────────────────┤
+│                       Severity           : [
+                                                                                                                                                                                                                                                                                                                                    38;5;166m[
+                                                                                                                                                                                                                                                                                                                                        1mMedium[
+                                                                                                                                                                                                                                                                                                                                            22m[
+                                                                                                                                                                                                                                                                                                                                                39m                       │
+│             Control Name       : Allow privilege escalation             │
+│                          Failed Resources   : 9                         │
+│                         All Resources      : 28                         │
+│                         % Compliance-Score : 68%                        │
+├─────────────────────────────────────────────────────────────────────────┤
+│                       Severity           : [
+                                                                                                                                                                                                                                                                                                                                                    38;5;166m[
+                                                                                                                                                                                                                                                                                                                                                        1mMedium[
+                                                                                                                                                                                                                                                                                                                                                            22m[
+                                                                                                                                                                                                                                                                                                                                                                39m                       │
+│             Control Name       : Ingress and Egress blocked             │
+│                         Failed Resources   : 19                         │
+│                         All Resources      : 31                         │
+│                         % Compliance-Score : 39%                        │
+├─────────────────────────────────────────────────────────────────────────┤
+│                       Severity           : [
+                                                                                                                                                                                                                                                                                                                                                                    38;5;166m[
+                                                                                                                                                                                                                                                                                                                                                                        1mMedium[
+                                                                                                                                                                                                                                                                                                                                                                            22m[
+                                                                                                                                                                                                                                                                                                                                                                                39m                       │
+│        Control Name       : Automatic mapping of service account        │
+│                         Failed Resources   : 29                         │
+│                         All Resources      : 98                         │
+│                         % Compliance-Score : 70%                        │
+├─────────────────────────────────────────────────────────────────────────┤
+│                       Severity           : [
+                                                                                                                                                                                                                                                                                                                                                                                    38;5;166m[
+                                                                                                                                                                                                                                                                                                                                                                                        1mMedium[
+                                                                                                                                                                                                                                                                                                                                                                                            22m[
+                                                                                                                                                                                                                                                                                                                                                                                                39m                       │
+│                Control Name       : Administrative Roles                │
+│                          Failed Resources   : 3                         │
+│                         All Resources      : 120                        │
+│                         % Compliance-Score : 98%                        │
+├─────────────────────────────────────────────────────────────────────────┤
+│                       Severity           : [
+                                                                                                                                                                                                                                                                                                                                                                                                    38;5;166m[
+                                                                                                                                                                                                                                                                                                                                                                                                        1mMedium[
+                                                                                                                                                                                                                                                                                                                                                                                                            22m[
+                                                                                                                                                                                                                                                                                                                                                                                                                39m                       │
+│             Control Name       : Cluster internal networking            │
+│                          Failed Resources   : 8                         │
+│                         All Resources      : 14                         │
+│                         % Compliance-Score : 43%                        │
+├─────────────────────────────────────────────────────────────────────────┤
+│                       Severity           : [
+                                                                                                                                                                                                                                                                                                                                                                                                                    38;5;166m[
+                                                                                                                                                                                                                                                                                                                                                                                                                        1mMedium[
+                                                                                                                                                                                                                                                                                                                                                                                                                            22m[
+                                                                                                                                                                                                                                                                                                                                                                                                                                39m                       │
+│                   Control Name       : Linux hardening                  │
+│                          Failed Resources   : 8                         │
+│                         All Resources      : 28                         │
+│                         % Compliance-Score : 71%                        │
+├─────────────────────────────────────────────────────────────────────────┤
+│                       Severity           : [
+                                                                                                                                                                                                                                                                                                                                                                                                                                    38;5;166m[
+                                                                                                                                                                                                                                                                                                                                                                                                                                        1mMedium[
+                                                                                                                                                                                                                                                                                                                                                                                                                                            22m[
+                                                                                                                                                                                                                                                                                                                                                                                                                                                39m                       │
+│           Control Name       : Secret/etcd encryption enabled           │
+│                          Failed Resources   : 1                         │
+│                          All Resources      : 1                         │
+│                         % Compliance-Score : 0%                         │
+├─────────────────────────────────────────────────────────────────────────┤
+│                       Severity           : [
+                                                                                                                                                                                                                                                                                                                                                                                                                                                    38;5;166m[
+                                                                                                                                                                                                                                                                                                                                                                                                                                                        1mMedium[
+                                                                                                                                                                                                                                                                                                                                                                                                                                                            22m[
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                39m                       │
+│                 Control Name       : Audit logs enabled                 │
+│                          Failed Resources   : 1                         │
+│                          All Resources      : 1                         │
+│                         % Compliance-Score : 0%                         │
+├─────────────────────────────────────────────────────────────────────────┤
+│                         Severity           : [
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                    38;5;220m[
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                        1mLow[
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                            22m[
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                39m                        │
+│           Control Name       : Immutable container filesystem           │
+│                         Failed Resources   : 13                         │
+│                         All Resources      : 28                         │
+│                         % Compliance-Score : 54%                        │
+├─────────────────────────────────────────────────────────────────────────┤
+│                         Severity           : [
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    38;5;220m[
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        1mLow[
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            22m[
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                39m                        │
+│                     Control Name       : PSP enabled                    │
+│                          Failed Resources   : 1                         │
+│                          All Resources      : 1                         │
+│                         % Compliance-Score : 0%                         │
+├─────────────────────────────────────────────────────────────────────────┤
+│ Resource Summary                                                        │
+│                                                                         │
+│ Failed Resources : 63                                                   │
+│ All Resources    : 269                                                  │
+│ % Compliance-Score    : 62.21%                                          │
+╰─────────────────────────────────────────────────────────────────────────╯
+[
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    97m[
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        1m🚨 * This control is scanned exclusively by the Kubescape operator, not the Kubescape CLI. Install the Kubescape operator:[
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            22m[
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                39m
+[
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    97m[
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        1m     https: //kubescape.io/docs/install-operator/.[22m[39m
+[
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            97m[
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                1m[
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    22m[
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        39m
